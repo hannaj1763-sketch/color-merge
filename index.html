@@ -1457,5 +1457,6 @@
   loop();
 })();
 </script>
+<script>/* 📶 인터넷 없이도 열리게: 이 게임을 휴대폰에 저장해 둬요 */ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));</script>
 </body>
 </html>
